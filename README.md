@@ -10,15 +10,15 @@ A collection of HTML and CSS practice files from my Web Development coursework. 
 - Applying external stylesheets
 - Organizing a basic website
 
-## Project Files
+## Project Structure
 
-| File | Description |
+| Folder | Description |
 | --- | --- |
-| `index.html` | Main web page |
-| `fundamentals.html` | HTML fundamentals practice |
-| `html5.html` | HTML5 practice |
-| `style.css` | General page styling |
-| `style unit3.css` | CSS practice for Unit 3 |
+| `Unit-1/` | Travel webpage (`travel.html`) and Unit 1 basics |
+| `Unit-2/` | Registration form (`registration.html`) and HTML5 practice |
+| `Unit-3/` | Courses webpage (`courses.html`) and CSS styling |
+| `Unit-4/` | Calculator app (`calculator.html`) and JavaScript practice |
+| `Unit-5/` | Event page (`index.html`, `style.css`, `event.svg`) |
 
 ## How to Run Locally
 
